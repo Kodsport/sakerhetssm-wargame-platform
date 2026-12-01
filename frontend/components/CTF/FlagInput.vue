@@ -12,7 +12,7 @@
         :value="modelValue"
         @input="$emit('update:modelValue', $event.target.value)"
       />
-      <InputReplacer :text="$t('common.loginToSubmit')" />
+      <InputReplacer v-else :text="$t('common.loginToSubmit')" />
     </template>
   </div>
 </template>
